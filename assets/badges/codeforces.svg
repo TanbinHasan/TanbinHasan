@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="30" viewBox="0 0 219 30">
+  <clipPath id="c"><rect width="219" height="30" rx="6"/></clipPath>
+  <g clip-path="url(#c)"><rect width="114" height="30" fill="#fff"/><rect x="114" width="105" height="30" fill="#1F8ACB"/></g>
+  <rect x=".5" y=".5" width="218" height="29" rx="5.5" fill="none" stroke="#000" stroke-opacity=".18"/>
+  <image x="10" y="6.5" width="17" height="17" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y4QzQzRCIgZD0iTTQuNSA3LjVDNS4zMjggNy41IDYgOC4xNzIgNiA5djEwLjVjMCAuODI4LS42NzIgMS41LTEuNSAxLjVoLTNDLjY3MyAyMSAwIDIwLjMyOCAwIDE5LjVWOWMwLS44MjguNjczLTEuNSAxLjUtMS41aDN6Ii8+PHBhdGggZmlsbD0iIzFGOEFDQiIgZD0iTTEzLjUgM2MuODI4IDAgMS41LjY3MiAxLjUgMS41djE1YzAgLjgyOC0uNjcyIDEuNS0xLjUgMS41aC0zYy0uODI3IDAtMS41LS42NzItMS41LTEuNXYtMTVjMC0uODI4LjY3My0xLjUgMS41LTEuNWgzeiIvPjxwYXRoIGZpbGw9IiNCMTFFMjYiIGQ9Ik0yMi41IDEwLjVjLjgyOCAwIDEuNS42NzIgMS41IDEuNXY3LjVjMCAuODI4LS42NzIgMS41LTEuNSAxLjVoLTNjLS44MjggMC0xLjUtLjY3Mi0xLjUtMS41VjEyYzAtLjgyOC42NzItMS41IDEuNS0xLjVoM3oiLz48L3N2Zz4="/>
+  <text x="33" y="19.5" fill="#222" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing=".8" textLength="71">CODEFORCES</text>
+  <text x="124" y="19.5" fill="#fff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing=".8" textLength="85">BlackIce666</text>
+</svg>

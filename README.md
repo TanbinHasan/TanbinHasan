@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/profile/BlackIce666"><img src="https://img.shields.io/badge/codeforces-BlackIce666-E95420?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=300a24" alt="Codeforces" /></a>
-  <a href="https://www.codechef.com/users/tanbin_hasan"><img src="https://img.shields.io/badge/codechef-tanbin__hasan-E95420?style=for-the-badge&logo=codechef&logoColor=white&labelColor=300a24" alt="CodeChef" /></a>
-  <a href="https://atcoder.jp/users/BlackIce666"><img src="https://img.shields.io/badge/atcoder-BlackIce666-E95420?style=for-the-badge&labelColor=300a24" alt="AtCoder" /></a>
-  <a href="https://www.linkedin.com/in/tanbin-hasan-ador"><img src="https://img.shields.io/badge/linkedin-connect-E95420?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=300a24" alt="LinkedIn" /></a>
+  <a href="https://codeforces.com/profile/BlackIce666"><img src="./assets/badges/codeforces.svg" alt="Codeforces" height="28" /></a>
+  <a href="https://www.codechef.com/users/tanbin_hasan"><img src="./assets/badges/codechef.svg" alt="CodeChef" height="28" /></a>
+  <a href="https://atcoder.jp/users/BlackIce666"><img src="./assets/badges/atcoder.svg" alt="AtCoder" height="28" /></a>
+  <a href="https://www.linkedin.com/in/tanbin-hasan-ador"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" height="28" /></a>
 </p>
 
 <p align="center">

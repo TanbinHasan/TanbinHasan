@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="30" viewBox="0 0 174 30">
+  <clipPath id="c"><rect width="174" height="30" rx="6"/></clipPath>
+  <g clip-path="url(#c)"><rect width="70" height="30" fill="#fff"/><rect x="70" width="105" height="30" fill="#222222"/></g>
+  <rect x=".5" y=".5" width="173" height="29" rx="5.5" fill="none" stroke="#000" stroke-opacity=".18"/>
+  
+  <text x="10" y="19.5" fill="#222" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing=".8" textLength="50">ATCODER</text>
+  <text x="80" y="19.5" fill="#fff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing=".8" textLength="85">BlackIce666</text>
+</svg>
