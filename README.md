@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/motd.svg" alt="Hi, I'm Tanbin Hasan Ador — backend engineer who lives in the terminal. I build secure, event-driven systems and APIs that stay up under load. Competitive programmer at heart." width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/desktop.svg" alt="Ubuntu desktop with a terminal running neofetch: C++, Go, TypeScript, Python, Java; Gin, NestJS, REST, gRPC; PostgreSQL, MySQL, MongoDB, Redis; AWS, Google Cloud, Docker, Terraform; LLMs, RAG, QLoRA, agents, MCP" width="100%" />
+  <img src="./assets/hero.svg" alt="Hello, world! I'm Tanbin Hasan Ador — Backend Engineer · Distributed Systems · GenAI &amp; AI Agents · Competitive Programmer" width="100%" />
 </p>
 
 <p align="center">
@@ -13,23 +9,9 @@
   <a href="https://www.linkedin.com/in/tanbin-hasan-ador"><img src="https://img.shields.io/badge/linkedin-connect-E95420?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=300a24" alt="LinkedIn" /></a>
 </p>
 
-<br/>
-
 <p align="center">
-  <img src="./assets/services.svg" alt="systemctl status tanbin: api, events, store, llm, rag, agents and deploy services all active" width="100%" />
+  <img src="./assets/skills.svg" alt="Toolbox — Languages: C++, Go, TypeScript, Python, Java. Backend: Gin, Node.js, NestJS, REST, gRPC, microservices, OAuth 2.0, RBAC. Data &amp; Events: PostgreSQL, MySQL, MongoDB, Redis, Pub/Sub, SQS, webhooks. Cloud &amp; DevOps: AWS, GCP, Docker, Terraform, CI/CD, Lambda, Bedrock, SageMaker. LLM Engineering: LLMs, RAG, embeddings, QLoRA, fine-tuning, Gradio. AI Agents: OpenAI Agents SDK, CrewAI, LangGraph, AutoGen, MCP." width="100%" />
 </p>
-
-<details>
-<summary><b><code>$ apt list --installed</code></b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ubuntu,linux,bash,cpp,go,ts,python,java,nodejs,nestjs,react,nextjs,postgres,mysql,mongodb,redis,docker,terraform,aws,gcp,githubactions,tensorflow,sklearn&perline=8&theme=dark" alt="Installed tools" />
-</p>
-
-</details>
-
-<br/>
 
 <p align="center">
   <picture>
