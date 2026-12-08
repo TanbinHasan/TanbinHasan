@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/motd.svg" alt="Hi, I'm Tanbin — backend engineer who lives in the terminal. I build secure, event-driven systems and APIs that stay up under load. Competitive programmer at heart." width="100%" />
+  <img src="./assets/motd.svg" alt="Hi, I'm Tanbin Hasan Ador — backend engineer who lives in the terminal. I build secure, event-driven systems and APIs that stay up under load. Competitive programmer at heart." width="100%" />
 </p>
 
 <p align="center">
